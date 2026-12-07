@@ -3,4 +3,4 @@ cni:
   - cilium
 write-kubeconfig-mode: '0644'
 selinux: true
-system-default-registry: registry.rancher.com
+prime: true
